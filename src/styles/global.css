@@ -283,7 +283,8 @@ ul, ol { margin: 0; }
 
 /* Scheme road */
 .road-v { display: grid; grid-template-columns: 58px minmax(0, 1fr); column-gap: 16px; }
-.road-v .lane { grid-row: 1 / span 5; position: relative; background: var(--road); border-inline: 2px solid var(--road-edge); border-radius: 4px; }
+.road-v .stop { grid-column: 2; }
+.road-v .lane { grid-column: 1; grid-row: 1 / span var(--steps, 5); position: relative; background: var(--road); border-inline: 2px solid var(--road-edge); border-radius: 4px; }
 .road-v .lane::before { content: ''; position: absolute; top: 0; bottom: 0; left: 25px; width: 3px; background: repeating-linear-gradient(180deg, #DCE3E8 0 22px, transparent 22px 40px); }
 .road-v .lane::after { content: ''; position: absolute; left: 0; right: 0; top: 0; height: var(--progress, 36%); background: rgba(4,199,141,.16); }
 .road-v .car { position: absolute; left: 30px; top: var(--progress, 36%); transform: translateY(-50%); z-index: 1; }
@@ -302,7 +303,7 @@ ul, ol { margin: 0; }
   .road-h .lane::before { content: ''; position: absolute; left: 0; right: 0; top: 37px; height: 3px; background: repeating-linear-gradient(90deg, #DCE3E8 0 30px, transparent 30px 56px); }
   .road-h .lane::after { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: var(--progress, 31%); background: rgba(4,199,141,.16); }
   .road-h .car { position: absolute; left: var(--progress, 31%); top: 42px; transform: translateX(-50%); z-index: 1; }
-  .road-h ol { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+  .road-h ol { list-style: none; margin: 20px 0 0; padding: 0; display: grid; grid-template-columns: repeat(var(--steps, 5), minmax(0, 1fr)); gap: 20px; }
   .road-h li { border-left: 2px solid var(--road-edge); padding-left: 14px; display: flex; flex-direction: column; gap: 6px; }
   .road-h li.done { border-color: var(--green); }
 }

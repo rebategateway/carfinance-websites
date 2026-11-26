@@ -7,11 +7,11 @@ import EndBand from '../components/EndBand.astro';
 import { SITE, FIGURES, SCHEME_UPDATED, FREE_ROUTE } from '../data/site';
 const updatedIso = new Date(SCHEME_UPDATED).toISOString().slice(0, 10);
 const url = new URL('/fca-redress-scheme/', SITE.url).href;
-const article = { '@type': 'Article', '@id': `${url}#article`, headline: 'The FCA car finance redress scheme: where it stands', dateModified: updatedIso, inLanguage: 'en-GB', mainEntityOfPage: { '@id': `${url}#webpage` }, publisher: { '@id': `${SITE.url}/#organization` }, about: { '@type': 'Thing', name: 'FCA motor finance consumer redress scheme (PS26/3)' }, citation: ['https://www.fca.org.uk/news/statements/fca-confirms-motor-finance-redress-scheme', 'https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme'] };
+const article = { '@type': 'Article', '@id': `${url}#article`, headline: 'The FCA car finance redress scheme: where it stands', dateModified: updatedIso, inLanguage: 'en-GB', mainEntityOfPage: { '@id': `${url}#webpage` }, publisher: { '@id': `${SITE.url}/#organization` }, about: { '@type': 'Thing', name: 'FCA motor finance consumer redress scheme (PS26/3)' }, citation: ['https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation', 'https://www.fca.org.uk/news/statements/fca-confirms-motor-finance-redress-scheme', 'https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme'] };
 const KEY = [
   { n: FIGURES.agreements, l: 'agreements eligible' },
   { n: FIGURES.average, l: 'average per agreement' },
-  { n: '16 Feb – 3 Mar 2027', l: 'legal challenge heard' },
+  { n: '16 Feb – 3 Mar 2027', l: 'hearing listed (may move)' },
   { n: FIGURES.deadlineShort, l: 'last day to complain' },
 ];
 const tick = '<svg class="tk" viewBox="0 0 28 28" aria-hidden="true"><rect x="1" y="1" width="26" height="26" rx="6" fill="#04C78D" stroke="#07131E" stroke-width="2"/><path d="M7.5 14.5l4.5 4.5 8.5-9.5" fill="none" stroke="#07131E" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
@@ -46,8 +46,8 @@ const UNFAIR = [
     <div class="wrap section">
       <div class="gtk gtk-3">
         <div><h3>How compensation is worked out</h3><p>For most people it’s based on the commission paid and the FCA’s estimate of how much more it cost you, plus interest at the Bank of England base rate plus 1%, with a minimum of 3% a year. In the most serious cases the lender refunds all the commission, plus interest.</p></div>
-        <div><h3>The legal challenge</h3><p>CA Auto Finance, Mercedes-Benz Financial Services, Volkswagen Financial Services and the consumer group Consumer Voice have challenged the rules. On 2 July 2026 the Upper Tribunal suspended parts of the scheme, so no compensation is payable until the challenges are decided. The full hearing is from 16 February to 3 March 2027.</p></div>
-        <div><h3>Deadlines</h3><p>While the scheme is paused, lenders don’t have to work out or pay compensation, but they must still tell people who complained if they’re not owed anything: by 18 November 2026 (agreements from April 2014, complained about by 30 June 2026) or 18 January 2027 (older agreements, complained about by 31 August 2026). Offers wait for the ruling. If your lender hasn’t contacted you, you can complain until {FIGURES.deadline}. If a lender writes to you about the scheme, you have six months to reply.</p></div>
+        <div><h3>The legal challenge</h3><p>CA Auto Finance, Mercedes-Benz Financial Services, Volkswagen Financial Services and the consumer group Consumer Voice have challenged the rules. On 2 July 2026 the Upper Tribunal suspended parts of the scheme, so no compensation is payable until the challenges are decided. The full hearing is listed for 16 February to 3 March 2027. On 26 November 2026 the FCA said it had found errors in how it grouped some agreements in the data behind the calculation. It expects the effect to be under £10 per agreement on average, and is discussing with the court whether the timetable changes. It also asked Barclays to pause the settlement offers it had started making.</p></div>
+        <div><h3>Deadlines</h3><p>While the scheme is paused, lenders don’t have to work out or pay compensation, but the rules still require them to tell people who complained if they’re not owed anything: by 18 November 2026 for agreements from April 2014 complained about by 30 June 2026 (now passed), and by 18 January 2027 for older agreements complained about by 31 August 2026. Offers wait for the ruling. If your lender hasn’t contacted you, you can complain until {FIGURES.deadline}. If a lender writes to you about the scheme, you have six months to reply.</p></div>
         <div><h3>Tax on your payout</h3><p>Lenders take basic-rate tax off the interest part of any compensation. Most people can reclaim it from HMRC. <a href="/car-finance-tax-rebate/">How to get it back</a>.</p></div>
       </div>
     </div>
@@ -56,6 +56,7 @@ const UNFAIR = [
   <section class="wrap section">
     <h2 class="d h2">Sources</h2>
     <ul class="srcs">
+      <li><a href="https://www.fca.org.uk/news/statements/motor-finance-compensation-scheme-calculation" rel="noopener">FCA: Motor finance compensation scheme calculation (26 November 2026)</a></li>
       <li><a href="https://www.fca.org.uk/news/statements/fca-confirms-motor-finance-redress-scheme" rel="noopener">FCA: FCA confirms motor finance redress scheme (30 March 2026)</a></li>
       <li><a href="https://www.fca.org.uk/publications/policy-statements/ps26-3-motor-finance-consumer-redress-scheme" rel="noopener">FCA: PS26/3 Motor finance consumer redress scheme</a></li>
     </ul>

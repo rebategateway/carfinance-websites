@@ -70,12 +70,14 @@ export const FIGURES = {
 // the car sits. Update SCHEME_UPDATED whenever this changes.
 // Hearing dates and the suspension rules: FCA statement "Motor finance legal challenge to be heard in
 // February 2027" (13 Oct 2026, updated 26 Oct 2026). Wording of the hearing and 2027 steps: Jack, 3 Nov 2026.
-export const SCHEME_UPDATED = '3 November 2026';
+// (Updated 26 Nov 2026: FCA statement "Motor finance compensation scheme calculation", 26 Nov 2026: data errors, timetable under discussion, Barclays asked to pause offers.)
+export const SCHEME_UPDATED = '26 November 2026';
 export const SCHEME_STEPS = [
   { when: 'March 2026', title: 'Scheme confirmed', text: 'For agreements from 6 April 2007 to 1 November 2024', done: true },
-  { when: 'July 2026', title: 'Payouts paused', text: 'While three lenders and a consumer group challenge the rules', done: true, now: true },
-  { when: '16 Feb – 3 Mar 2027', title: 'Full hearing', text: 'Lenders must still tell you by 18 November or 18 January if you’re not owed anything. Offers wait for the ruling.' },
-  { when: '2027', title: 'Payments expected', text: 'Only if the scheme is upheld and that decision isn’t appealed' },
+  { when: 'July 2026', title: 'Payouts paused', text: 'While three lenders and a consumer group challenge the rules', done: true },
+  { when: 'November 2026', title: 'FCA finds data errors', text: 'It puts the effect at under £10 per agreement on average, but the court timetable may move', done: true, now: true },
+  { when: '16 Feb – 3 Mar 2027', title: 'Full hearing', text: 'Dates may move. Lenders must still tell some people they’re not owed anything; offers wait for the ruling' },
+  { when: 'After the ruling', title: 'Payments', text: 'Only if the scheme is upheld and that decision isn’t appealed' },
   { when: '31 August 2027', title: 'Last day to complain', text: 'If your lender hasn’t contacted you' },
 ] as const;
 

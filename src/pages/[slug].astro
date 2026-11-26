@@ -27,8 +27,8 @@ const checked = new Date(l.checked).toLocaleDateString('en-GB', { day: 'numeric'
 const faqs: Faq[] = [
   { q: `My ${l.name} agreement is paid off. Does it count?`, a: `<p>Yes. ${l.name} agreements from ${FIGURES.from} to ${FIGURES.to} count whether you’ve paid them off or are still paying.</p>` },
   { q: `Is ${l.name} challenging the FCA scheme?`, a: l.challenging
-    ? `<p>Yes. ${l.legalName} is one of three lenders challenging the FCA’s rules in the Upper Tribunal, with the consumer group Consumer Voice. The full hearing is from 16 February to 3 March 2027. Complaints can still be made while it goes ahead.</p>`
-    : `<p>No. The lenders challenging the scheme are ${CHALLENGERS.join(', ').replace(/, ([^,]*)$/, ' and $1')}. Payouts under the scheme are paused for every lender until the challenges are decided, after the hearing from 16 February to 3 March 2027.</p>` },
+    ? `<p>Yes. ${l.legalName} is one of three lenders challenging the FCA’s rules in the Upper Tribunal, with the consumer group Consumer Voice. The full hearing is listed for 16 February to 3 March 2027. Complaints can still be made while it goes ahead.</p>`
+    : `<p>No. The lenders challenging the scheme are ${CHALLENGERS.join(', ').replace(/, ([^,]*)$/, ' and $1')}. Payouts under the scheme are paused for every lender until the challenges are decided, after the hearing listed for 16 February to 3 March 2027.</p>` },
   { q: `I’ve had a letter from ${l.name}. What does it mean?`, a: '<p>While the scheme is paused, lenders don’t have to work out or pay compensation. They must still tell people who have already complained if they’re not owed anything: by 18 November 2026 for agreements from 1 April 2014 complained about by 30 June 2026, and by 18 January 2027 for older agreements complained about by 31 August 2026. Offers wait for the ruling. If you’re told you’re not owed and you disagree, you can ask the lender to look again, then go to the Financial Ombudsman.</p>' },
 ];
 if (l.brands?.length) faqs.splice(1, 0, { q: `Which cars did ${l.name} finance?`, a: `<p>${l.legalName} finances ${l.brands.join(', ').replace(/, ([^,]*)$/, ' and $1')}, among others, through dealers across the UK.</p>` });
@@ -65,9 +65,9 @@ const lenderOrg = { '@type': 'Organization', '@id': `${new URL(path, SITE.url).h
     <aside class="who" style="text-align:left">
       <h2 class="d" style="font-size:24px">What {l.name} has to do next</h2>
       <ul class="timeline">
-        <li class="next"><div><b>By 18 November 2026</b><span>Tell you if you’re not owed, for agreements from April 2014 complained about by 30 June 2026</span></div></li>
-        <li><div><b>By 18 January 2027</b><span>The same for older agreements complained about by 31 August 2026</span></div></li>
-        <li><div><b>After the hearing in early 2027</b><span>Make offers, only if the scheme is upheld and that decision isn’t appealed</span></div></li>
+        <li class="done"><div><b>By 18 November 2026</b><span>Tell you if you’re not owed, for agreements from April 2014 complained about by 30 June 2026</span></div></li>
+        <li class="next"><div><b>By 18 January 2027</b><span>The same for older agreements complained about by 31 August 2026</span></div></li>
+        <li><div><b>After the ruling</b><span>Make offers, only if the scheme is upheld and that decision isn’t appealed</span></div></li>
       </ul>
       <a href="/fca-redress-scheme/" style="color:#fff;font-size:14px;font-weight:600">Full FCA scheme timeline</a>
     </aside>
