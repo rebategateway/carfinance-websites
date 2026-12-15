@@ -1,7 +1,7 @@
 ---
 import { SCHEME_STEPS, SCHEME_UPDATED, CLAIM_URL } from '../data/site';
 interface Props { heading?: string; cta?: boolean; level?: 'h1' | 'h2' }
-const { heading = 'Where the scheme is now', cta = true } = Astro.props;
+const { heading = 'Where things stand', cta = true } = Astro.props;
 // Progress along the road: just past the "now" step.
 const nowIndex = SCHEME_STEPS.findIndex((s) => 'now' in s && s.now);
 const progressH = `${Math.round(((nowIndex + 0.55) / SCHEME_STEPS.length) * 100)}%`;
@@ -12,7 +12,7 @@ const progressV = `${Math.round(((nowIndex + 0.8) / SCHEME_STEPS.length) * 100)}
     <div class="sec-head row">
       <div class="stack" style="gap:8px">
         <h2 class="d h2">{heading}</h2>
-        <p class="small" style="color:var(--dark-muted)">Updated {SCHEME_UPDATED}. We update this as the case moves.</p>
+        <p class="small" style="color:var(--dark-muted)">Updated {SCHEME_UPDATED}. We update this as things move.</p>
       </div>
       <a href="/fca-redress-scheme/" class="small">Full timeline and sources</a>
     </div>
@@ -44,7 +44,7 @@ const progressV = `${Math.round(((nowIndex + 0.8) / SCHEME_STEPS.length) * 100)}
 
     {cta && (
       <div class="road-foot">
-        <p>People who have already complained are dealt with first.</p>
+        <p>Claims now go to each lender under the normal complaint rules.</p>
         <a class="btn btn-green" href={CLAIM_URL} rel="sponsored noopener">Find my agreements <span aria-hidden="true">→</span></a>
       </div>
     )}

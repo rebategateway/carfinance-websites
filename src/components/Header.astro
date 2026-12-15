@@ -32,7 +32,7 @@ const chev = '<svg class="chev" width="10" height="6" viewBox="0 0 10 6" aria-hi
           </div>
         </li>
         <li><a class="nav-a" href="/how-it-works/" aria-current={active === 'how' ? 'page' : undefined}>How it works</a></li>
-        <li><a class="nav-a" href="/fca-redress-scheme/" aria-current={active === 'scheme' ? 'page' : undefined}>The FCA scheme</a></li>
+        <li><a class="nav-a" href="/fca-redress-scheme/" aria-current={active === 'scheme' ? 'page' : undefined}>FCA update</a></li>
         <li class="dd">
           <button class:list={['nav-btn', { on: helpOn }]} type="button" aria-expanded="false" aria-controls="dd-help" data-dd>Help<Fragment set:html={chev} /></button>
           <div class="dd-panel p-help" id="dd-help">
@@ -65,7 +65,7 @@ const chev = '<svg class="chev" width="10" height="6" viewBox="0 0 10 6" aria-hi
     <ul class="m-main">
       <li style="--i:0"><a href={LETTER.href}>{LETTER.label}</a></li>
       <li style="--i:1"><a href="/how-it-works/">How it works</a></li>
-      <li style="--i:2"><a href="/fca-redress-scheme/">The FCA scheme</a></li>
+      <li style="--i:2"><a href="/fca-redress-scheme/">FCA update</a></li>
       <li style="--i:3">
         <details class="m-acc">
           <summary>Lenders</summary>

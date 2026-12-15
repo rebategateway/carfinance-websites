@@ -43,8 +43,9 @@ export const PAYMENT_LINE =
   'We may receive a fee for introducing you to a third party CMC or panel solicitor, this does not affect any compensation you may receive.';
 export const NO_WIN_LINE =
   'Where No Win, No Fee is offered – You pay nothing unless your claim is successful. A fee between 18 – 36% including VAT applies on successful claims (fee dependent on level of redress secured), and a cancellation fee may apply outside the 14 day cooling-off period.';
+// 15 Dec 2026: "including the FCA’s motor finance redress scheme" removed, the FCA has dropped the scheme (FCA statement "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans", 15 Dec 2026).
 export const CHOICES_LINE =
-  'Please note that you have the right to pursue your motor finance mis selling claim with the lender directly, through the Financial Ombudsman Service or any public compensation scheme, including the FCA’s motor finance redress scheme. Whilst we will always strive to get you the maximum amount of compensation possible, there is no guarantee that we will recover any more than you may achieve if you pursued the claim on your own.';
+  'Please note that you have the right to pursue your motor finance mis selling claim with the lender directly, through the Financial Ombudsman Service or any public compensation scheme. Whilst we will always strive to get you the maximum amount of compensation possible, there is no guarantee that we will recover any more than you may achieve if you pursued the claim on your own.';
 export const SWITCH_LINE =
   'If you have already instructed a claims management company to act on your behalf you will need to terminate your instructions before entering into your contract with us (dependent on who you have instructed termination fees may apply, you will need to check with the instructed firm).';
 // Old site: proof points shown under the hero.
@@ -59,8 +60,6 @@ export const PROOF = {
 export const FIGURES = {
   average: '£829',
   agreements: '12.1m',
-  deadline: '31 August 2027',
-  deadlineShort: '31 Aug 2027',
   from: '6 April 2007',
   to: '1 November 2024',
   source: 'FCA, March 2026',
@@ -71,14 +70,15 @@ export const FIGURES = {
 // Hearing dates and the suspension rules: FCA statement "Motor finance legal challenge to be heard in
 // February 2027" (13 Oct 2026, updated 26 Oct 2026). Wording of the hearing and 2027 steps: Jack, 3 Nov 2026.
 // (Updated 26 Nov 2026: FCA statement "Motor finance compensation scheme calculation", 26 Nov 2026: data errors, timetable under discussion, Barclays asked to pause offers.)
-export const SCHEME_UPDATED = '26 November 2026';
+// 15 Dec 2026: the FCA dropped the scheme (FCA statement "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans", 15 Dec 2026). The 31 August 2027 deadline and the hearing went with it.
+export const SCHEME_UPDATED = '15 December 2026';
 export const SCHEME_STEPS = [
   { when: 'March 2026', title: 'Scheme confirmed', text: 'For agreements from 6 April 2007 to 1 November 2024', done: true },
-  { when: 'July 2026', title: 'Payouts paused', text: 'While three lenders and a consumer group challenge the rules', done: true },
-  { when: 'November 2026', title: 'FCA finds data errors', text: 'It puts the effect at under £10 per agreement on average, but the court timetable may move', done: true, now: true },
-  { when: '16 Feb – 3 Mar 2027', title: 'Full hearing', text: 'Dates may move. Lenders must still tell some people they’re not owed anything; offers wait for the ruling' },
-  { when: 'After the ruling', title: 'Payments', text: 'Only if the scheme is upheld and that decision isn’t appealed' },
-  { when: '31 August 2027', title: 'Last day to complain', text: 'If your lender hasn’t contacted you' },
+  { when: 'July 2026', title: 'Payouts paused', text: 'While three lenders and a consumer group challenged the rules', done: true },
+  { when: 'November 2026', title: 'FCA finds data errors', text: 'In the figures behind the compensation calculation', done: true },
+  { when: '15 December 2026', title: 'FCA drops the scheme', text: 'It won’t defend it in court, and says a new scheme is very unlikely', done: true, now: true },
+  { when: 'End of January 2027', title: 'FCA update', text: 'On redress agreed with each lender, and when lenders must answer complaints' },
+  { when: 'Then', title: 'Normal complaint rules', text: 'Your lender has 8 weeks to answer, then the Financial Ombudsman can look at it for free' },
 ] as const;
 
 // CMCOB 5.2 fee caps, including VAT. TODO (Jack): confirm Consultation Claims' own bands match.
@@ -96,7 +96,7 @@ export const gbp = (n: number) => `£${n.toLocaleString('en-GB')}`;
 export const NAV = [
   { id: 'lenders', label: 'Lenders', href: '/lenders/' },
   { id: 'how', label: 'How it works', href: '/how-it-works/' },
-  { id: 'scheme', label: 'The FCA scheme', href: '/fca-redress-scheme/' },
+  { id: 'scheme', label: 'FCA update', href: '/fca-redress-scheme/' },
   { id: 'fees', label: 'Fees', href: '/fees/' },
   { id: 'faqs', label: 'FAQs', href: '/faqs/' },
 ] as const;
@@ -137,7 +137,7 @@ export const LETTER = { label: 'Received a letter?', href: '/received-a-letter/'
 export const FOOTER_LINKS = [
   { label: 'How it works', href: '/how-it-works/' },
   { label: 'Lenders', href: '/lenders/' },
-  { label: 'The FCA scheme', href: '/fca-redress-scheme/' },
+  { label: 'FCA update', href: '/fca-redress-scheme/' },
   { label: 'Fees', href: '/fees/' },
   { label: 'FAQs', href: '/faqs/' },
   { label: 'Received a letter?', href: '/received-a-letter/' },

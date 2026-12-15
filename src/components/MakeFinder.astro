@@ -19,7 +19,7 @@ const first = MAKES.find((m) => m.make === DEFAULT_MAKE) ?? MAKES[0];
     <div class="result" aria-live="polite">
       <span class="small muted">Usually financed by</span>
       <span class="d lender" data-lender>{first.lender}</span>
-      <div class="meta"><span data-group>{first.group}</span><span class:list={['chip', first.challenging ? 'chip-warn' : 'chip-ok']} data-chip>{first.challenging ? 'Challenging the scheme' : 'Not challenging the scheme'}</span></div>
+      <div class="meta"><span data-group>{first.group}</span></div>
       <a href={first.slug ? lenderHref(first.slug) : '/lenders/'} data-link style="font-weight:500;margin-top:6px">{first.slug ? `About ${first.make} finance →` : 'All lenders →'}</a>
     </div>
     <p class="small muted">Bought from a used car dealer? It may have been Black Horse, Close Brothers, MotoNovo or Santander Consumer instead. The search finds them all.</p>
@@ -33,9 +33,6 @@ const first = MAKES.find((m) => m.make === DEFAULT_MAKE) ?? MAKES[0];
       const m = makes.find((x) => x.make === (e.target as HTMLSelectElement).value)!;
       root.querySelector('[data-lender]')!.textContent = m.lender;
       root.querySelector('[data-group]')!.textContent = m.group;
-      const chip = root.querySelector('[data-chip]')!;
-      chip.textContent = m.challenging ? 'Challenging the scheme' : 'Not challenging the scheme';
-      chip.className = 'chip ' + (m.challenging ? 'chip-warn' : 'chip-ok');
       const a = root.querySelector<HTMLAnchorElement>('[data-link]')!;
       a.href = m.slug ? `/${m.slug}/` : '/lenders/';
       a.textContent = m.slug ? `About ${m.make} finance →` : 'All lenders →';
